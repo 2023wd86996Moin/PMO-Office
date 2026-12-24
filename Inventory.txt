@@ -1,7 +1,11 @@
-PMO Office Inventory
+PMO Office Inventory - Updated
 
-1. Laptop - 10
-2. Desktop - 5
-3. Keyboard - 15
-4. Mouse - 15
-5. Monitor - 10
+1. Laptop - 12
+2. Desktop - 8
+3. Keyboard - 20
+4. Mouse - 20
+5. Monitor - 15
+6. Printer - 3
+7. Projector - 2
+
+Inventory Status: Updated
