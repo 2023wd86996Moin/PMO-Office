@@ -1,0 +1,18 @@
+PMO Office Project Planning
+
+Project Name: PMO Office Management
+Project Manager: Moin Bashir Datarange
+
+Project Objectives:
+1. Maintain office inventory.
+2. Track office equipment.
+3. Manage project resources.
+4. Improve office operations.
+
+Project Activities:
+1. Create inventory list.
+2. Update inventory records.
+3. Review available resources.
+4. Prepare project reports.
+
+Project Status: In Progress
