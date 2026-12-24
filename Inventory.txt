@@ -1,0 +1,7 @@
+PMO Office Inventory
+
+1. Laptop - 10
+2. Desktop - 5
+3. Keyboard - 15
+4. Mouse - 15
+5. Monitor - 10
